@@ -1,0 +1,23 @@
+{
+  "name": "codex-claude-koprusu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs install",
+    "check": "node scripts/setup.mjs check",
+    "test": "node --test tests/*.test.mjs",
+    "remove": "node scripts/setup.mjs remove",
+    "claude:cli": "node codex-to-claude/launch-claude.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.0"
+  }
+}
